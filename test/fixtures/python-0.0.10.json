@@ -1,0 +1,1399 @@
+{
+  "source": {
+    "repository": "https://github.com/LarremoreLab/SpringRank",
+    "commit": "f97a489e85e44c553a437e7c6f9e40a800a5ade4",
+    "packageVersion": "0.0.10",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "cases": [
+    {
+      "id": "two-node-3-to-1",
+      "players": [
+        "winner",
+        "runner"
+      ],
+      "comparisons": [
+        {
+          "winner": "winner",
+          "loser": "runner",
+          "weight": 3
+        },
+        {
+          "winner": "runner",
+          "loser": "winner",
+          "weight": 1
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "winner": 0.25,
+          "runner": -0.25
+        },
+        "componentCenteredScores": {
+          "winner": 0.25,
+          "runner": -0.25
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "winner": 0.5000000000000003,
+          "runner": -0.5000000000000003
+        },
+        "beta": 1.0986122886681104,
+        "predictions": [
+          {
+            "a": "winner",
+            "b": "runner",
+            "probability": 0.7500000000000002
+          }
+        ],
+        "components": [
+          [
+            "winner",
+            "runner"
+          ]
+        ],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "two-node-regularized",
+      "players": [
+        "winner",
+        "runner"
+      ],
+      "comparisons": [
+        {
+          "winner": "winner",
+          "loser": "runner",
+          "weight": 3
+        },
+        {
+          "winner": "runner",
+          "loser": "winner",
+          "weight": 1
+        }
+      ],
+      "options": {
+        "alpha": 0.5,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "winner": 0.23529411764705882,
+          "runner": -0.23529411764705882
+        },
+        "componentCenteredScores": {
+          "winner": 0.23529411764705882,
+          "runner": -0.23529411764705882
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "winner": 0.5,
+          "runner": -0.5
+        },
+        "beta": 1.1672755567098667,
+        "predictions": [
+          {
+            "a": "winner",
+            "b": "runner",
+            "probability": 0.75
+          }
+        ],
+        "components": [
+          [
+            "winner",
+            "runner"
+          ]
+        ],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "weighted-connected",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 2.25
+        },
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 1.75
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "a",
+          "loser": "c",
+          "weight": 0.5
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 1.25
+        },
+        {
+          "winner": "c",
+          "loser": "b",
+          "weight": 1.5
+        },
+        {
+          "winner": "c",
+          "loser": "d",
+          "weight": 3
+        },
+        {
+          "winner": "d",
+          "loser": "b",
+          "weight": 2
+        },
+        {
+          "winner": "d",
+          "loser": "c",
+          "weight": 0.75
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "a": 0.23684399197008935,
+          "b": -0.34660883280756694,
+          "c": 0.1657226842558424,
+          "d": -0.055957843418364794
+        },
+        "componentCenteredScores": {
+          "a": 0.23684399197008935,
+          "b": -0.34660883280756694,
+          "c": 0.1657226842558424,
+          "d": -0.0559578434183648
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.4789975419387885,
+          "b": -0.700987926896892,
+          "c": 0.3351605322210215,
+          "d": -0.11317014726291788
+        },
+        "beta": 1.110926609196463,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.785219469031253
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5394232752646818
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "probability": 0.6571372546967864
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.2426279467029053
+          },
+          {
+            "a": "b",
+            "b": "d",
+            "probability": 0.3439402681606554
+          },
+          {
+            "a": "c",
+            "b": "d",
+            "probability": 0.6207049838706205
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "absoluteResidual": 7.175782555093401e-13
+      }
+    },
+    {
+      "id": "weighted-connected-regularized",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 2.25
+        },
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 1.75
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "a",
+          "loser": "c",
+          "weight": 0.5
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 1.25
+        },
+        {
+          "winner": "c",
+          "loser": "b",
+          "weight": 1.5
+        },
+        {
+          "winner": "c",
+          "loser": "d",
+          "weight": 3
+        },
+        {
+          "winner": "d",
+          "loser": "b",
+          "weight": 2
+        },
+        {
+          "winner": "d",
+          "loser": "c",
+          "weight": 0.75
+        }
+      ],
+      "options": {
+        "alpha": 0.78,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "a": 0.21957415603179037,
+          "b": -0.329691004362208,
+          "c": 0.15840904944766976,
+          "d": -0.048292201117251854
+        },
+        "componentCenteredScores": {
+          "a": 0.2195741560317903,
+          "b": -0.32969100436220805,
+          "c": 0.1584090494476697,
+          "d": -0.04829220111725192
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.4693230867105871,
+          "b": -0.7046894890744007,
+          "c": 0.3385873155259063,
+          "d": -0.10322091316209214
+        },
+        "beta": 1.1741001758450336,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.784110735507909
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5358453812339087
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "probability": 0.6522635593652517
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.24119177418177742
+          },
+          {
+            "a": "b",
+            "b": "d",
+            "probability": 0.3405642444953762
+          },
+          {
+            "a": "c",
+            "b": "d",
+            "probability": 0.6190165207883171
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "absoluteResidual": 1.8444410139024814e-15
+      }
+    },
+    {
+      "id": "reversed-direction",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comparisons": [
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 2.25
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 1.75
+        },
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 0.5
+        },
+        {
+          "winner": "c",
+          "loser": "b",
+          "weight": 2
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "a",
+          "loser": "c",
+          "weight": 1.25
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 1.5
+        },
+        {
+          "winner": "d",
+          "loser": "c",
+          "weight": 3
+        },
+        {
+          "winner": "b",
+          "loser": "d",
+          "weight": 2
+        },
+        {
+          "winner": "c",
+          "loser": "d",
+          "weight": 0.75
+        }
+      ],
+      "options": {
+        "alpha": 0.78,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "a": -0.21957415603179037,
+          "b": 0.329691004362208,
+          "c": -0.15840904944766976,
+          "d": 0.048292201117251854
+        },
+        "componentCenteredScores": {
+          "a": -0.2195741560317903,
+          "b": 0.32969100436220805,
+          "c": -0.1584090494476697,
+          "d": 0.04829220111725192
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": -0.4693230867105871,
+          "b": 0.7046894890744007,
+          "c": -0.3385873155259063,
+          "d": 0.10322091316209214
+        },
+        "beta": 1.1741001758450336,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.21588926449209098
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.4641546187660914
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "probability": 0.34773644063474834
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.7588082258182226
+          },
+          {
+            "a": "b",
+            "b": "d",
+            "probability": 0.6594357555046239
+          },
+          {
+            "a": "c",
+            "b": "d",
+            "probability": 0.38098347921168285
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "absoluteResidual": 1.8444410139024814e-15
+      }
+    },
+    {
+      "id": "weighted-fixed-beta",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 2.25
+        },
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 1.75
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "a",
+          "loser": "c",
+          "weight": 0.5
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 1.25
+        },
+        {
+          "winner": "c",
+          "loser": "b",
+          "weight": 1.5
+        },
+        {
+          "winner": "c",
+          "loser": "d",
+          "weight": 3
+        },
+        {
+          "winner": "d",
+          "loser": "b",
+          "weight": 2
+        },
+        {
+          "winner": "d",
+          "loser": "c",
+          "weight": 0.75
+        }
+      ],
+      "options": {
+        "alpha": 0.78,
+        "maxBeta": 20,
+        "beta": 1.7
+      },
+      "reference": {
+        "scores": {
+          "a": 0.21957415603179037,
+          "b": -0.329691004362208,
+          "c": 0.15840904944766976,
+          "d": -0.048292201117251854
+        },
+        "componentCenteredScores": {
+          "a": 0.2195741560317903,
+          "b": -0.32969100436220805,
+          "c": 0.1584090494476697,
+          "d": -0.04829220111725192
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.6795410339102991,
+          "b": -1.020332128444037,
+          "c": 0.49024644424379377,
+          "d": -0.14945534971005506
+        },
+        "beta": 1.7,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.8661689206696627
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5518037745379012
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "probability": 0.7131527142671055
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.15982373156803784
+          },
+          {
+            "a": "b",
+            "b": "d",
+            "probability": 0.2775281814341497
+          },
+          {
+            "a": "c",
+            "b": "d",
+            "probability": 0.6688047873288018
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "absoluteResidual": 1.8444410139024814e-15
+      }
+    },
+    {
+      "id": "hierarchy-beta-cap",
+      "players": [
+        "h",
+        "m",
+        "l"
+      ],
+      "comparisons": [
+        {
+          "winner": "h",
+          "loser": "m",
+          "weight": 9
+        },
+        {
+          "winner": "m",
+          "loser": "l",
+          "weight": 2
+        },
+        {
+          "winner": "h",
+          "loser": "l",
+          "weight": 4
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "reference": {
+        "scores": {
+          "h": 0.7204301075268847,
+          "m": -0.15053763440860257,
+          "l": -0.5698924731182823
+        },
+        "componentCenteredScores": {
+          "h": 0.7204301075268847,
+          "m": -0.15053763440860254,
+          "l": -0.5698924731182823
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "h": 26.230549756558432,
+          "m": -5.481010396892799,
+          "l": -20.749539359665636
+        },
+        "beta": 20.0,
+        "predictions": [
+          {
+            "a": "h",
+            "b": "m",
+            "probability": 0.9999999999999993
+          },
+          {
+            "a": "h",
+            "b": "l",
+            "probability": 1.0
+          },
+          {
+            "a": "m",
+            "b": "l",
+            "probability": 0.9999999481127946
+          }
+        ],
+        "components": [
+          [
+            "h",
+            "m",
+            "l"
+          ]
+        ],
+        "absoluteResidual": 6.600068119823028e-14
+      }
+    },
+    {
+      "id": "hierarchy-custom-cap",
+      "players": [
+        "h",
+        "m",
+        "l"
+      ],
+      "comparisons": [
+        {
+          "winner": "h",
+          "loser": "m",
+          "weight": 9
+        },
+        {
+          "winner": "m",
+          "loser": "l",
+          "weight": 2
+        },
+        {
+          "winner": "h",
+          "loser": "l",
+          "weight": 4
+        }
+      ],
+      "options": {
+        "alpha": 0.25,
+        "maxBeta": 3.25
+      },
+      "reference": {
+        "scores": {
+          "h": 0.7090732967387795,
+          "m": -0.15369712625121082,
+          "l": -0.5553761704875686
+        },
+        "componentCenteredScores": {
+          "h": 0.7090732967387795,
+          "m": -0.15369712625121085,
+          "l": -0.5553761704875686
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "h": 4.195271140094116,
+          "m": -0.9093574966688519,
+          "l": -3.2859136434252636
+        },
+        "beta": 3.25,
+        "predictions": [
+          {
+            "a": "h",
+            "b": "m",
+            "probability": 0.99634503736118
+          },
+          {
+            "a": "h",
+            "b": "l",
+            "probability": 0.9997305670536611
+          },
+          {
+            "a": "m",
+            "b": "l",
+            "probability": 0.931560678127962
+          }
+        ],
+        "components": [
+          [
+            "h",
+            "m",
+            "l"
+          ]
+        ],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "disconnected",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "x",
+        "y",
+        "z"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 3
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 1
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "x",
+          "loser": "y",
+          "weight": 4
+        },
+        {
+          "winner": "y",
+          "loser": "x",
+          "weight": 2
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "compareMode": "within-components",
+      "reference": {
+        "scores": {
+          "a": 0.18181818181818107,
+          "b": -0.09090909090908947,
+          "c": -0.6363636363636351,
+          "x": 0.34848484848484795,
+          "y": 0.015151515151514333,
+          "z": 0.18181818181818113
+        },
+        "componentCenteredScores": {
+          "a": 0.36363636363636226,
+          "b": 0.09090909090909172,
+          "c": -0.4545454545454539,
+          "x": 0.1666666666666668,
+          "y": -0.16666666666666682,
+          "z": 0.0
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.3629716011644075,
+          "b": -0.18148580058220162,
+          "c": -1.270400604075429,
+          "x": 0.6956955688984495,
+          "y": 0.030247633430365784,
+          "z": 0.36297160116440763
+        },
+        "beta": 1.0966039190610892,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.6452323902601048
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.8574711106278698
+          },
+          {
+            "a": "a",
+            "b": "x",
+            "probability": 0.4096204490879693
+          },
+          {
+            "a": "a",
+            "b": "y",
+            "probability": 0.5903795509120308
+          },
+          {
+            "a": "a",
+            "b": "z",
+            "probability": 0.5
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.7678650618460775
+          },
+          {
+            "a": "b",
+            "b": "x",
+            "probability": 0.27614155674659757
+          },
+          {
+            "a": "b",
+            "b": "y",
+            "probability": 0.44210756752929997
+          },
+          {
+            "a": "b",
+            "b": "z",
+            "probability": 0.3547676097398952
+          },
+          {
+            "a": "c",
+            "b": "x",
+            "probability": 0.10340254518167796
+          },
+          {
+            "a": "c",
+            "b": "y",
+            "probability": 0.19326886615154085
+          },
+          {
+            "a": "c",
+            "b": "z",
+            "probability": 0.1425288893721301
+          },
+          {
+            "a": "x",
+            "b": "y",
+            "probability": 0.6750398747075893
+          },
+          {
+            "a": "x",
+            "b": "z",
+            "probability": 0.5903795509120308
+          },
+          {
+            "a": "y",
+            "b": "z",
+            "probability": 0.4096204490879693
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c"
+          ],
+          [
+            "x",
+            "y"
+          ],
+          [
+            "z"
+          ]
+        ],
+        "absoluteResidual": 1.3679191200825903e-14
+      }
+    },
+    {
+      "id": "disconnected-regularized",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "x",
+        "y",
+        "z"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 3
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 1
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "x",
+          "loser": "y",
+          "weight": 4
+        },
+        {
+          "winner": "y",
+          "loser": "x",
+          "weight": 2
+        }
+      ],
+      "options": {
+        "alpha": 0.5,
+        "maxBeta": 20
+      },
+      "compareMode": "compare-scores-only-across-components",
+      "reference": {
+        "scores": {
+          "a": 0.32075471698113206,
+          "b": 0.07547169811320754,
+          "c": -0.39622641509433965,
+          "x": 0.16,
+          "y": -0.16,
+          "z": 0.0
+        },
+        "componentCenteredScores": {
+          "a": 0.32075471698113206,
+          "b": 0.07547169811320756,
+          "c": -0.39622641509433965,
+          "x": 0.16,
+          "y": -0.16,
+          "z": 0.0
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.7000289153080275,
+          "b": 0.16471268595483,
+          "c": -0.8647416012628575,
+          "x": 0.3491908942242396,
+          "y": -0.3491908942242396,
+          "z": 0.0
+        },
+        "beta": 1.1988293983929865,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.6429302238928555
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.848009796288632
+          },
+          {
+            "a": "a",
+            "b": "x",
+            "probability": 0.5951832778402776
+          },
+          {
+            "a": "a",
+            "b": "y",
+            "probability": 0.7600011429763243
+          },
+          {
+            "a": "a",
+            "b": "z",
+            "probability": 0.6833175975924265
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.7560180732690743
+          },
+          {
+            "a": "b",
+            "b": "x",
+            "probability": 0.44950521517106456
+          },
+          {
+            "a": "b",
+            "b": "y",
+            "probability": 0.6375117823795423
+          },
+          {
+            "a": "b",
+            "b": "z",
+            "probability": 0.5451158031730842
+          },
+          {
+            "a": "c",
+            "b": "x",
+            "probability": 0.2085577129387316
+          },
+          {
+            "a": "c",
+            "b": "y",
+            "probability": 0.36207015105207946
+          },
+          {
+            "a": "c",
+            "b": "z",
+            "probability": 0.27888165460232106
+          },
+          {
+            "a": "x",
+            "b": "y",
+            "probability": 0.6829258899825119
+          },
+          {
+            "a": "x",
+            "b": "z",
+            "probability": 0.5947472086964388
+          },
+          {
+            "a": "y",
+            "b": "z",
+            "probability": 0.4052527913035611
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c"
+          ],
+          [
+            "x",
+            "y"
+          ],
+          [
+            "z"
+          ]
+        ],
+        "absoluteResidual": 1.1102230246251565e-16
+      }
+    },
+    {
+      "id": "isolated-zero-edges",
+      "players": [
+        "a",
+        "b",
+        "c"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 0
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "betaIdentifiable": false,
+      "reference": {
+        "scores": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "componentCenteredScores": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "beta": 0.01,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.5
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.5
+          }
+        ],
+        "components": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ]
+        ],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "empty",
+      "players": [],
+      "comparisons": [],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "betaIdentifiable": false,
+      "reference": {
+        "scores": {},
+        "componentCenteredScores": {},
+        "scaledForOneRankWinProbability75Percent": {},
+        "beta": 0.01,
+        "predictions": [],
+        "components": [],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "cyclic-balance",
+      "players": [
+        "a",
+        "b",
+        "c"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 1
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 1
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 1
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "betaIdentifiable": false,
+      "reference": {
+        "scores": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "componentCenteredScores": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.0,
+          "b": 0.0,
+          "c": 0.0
+        },
+        "beta": 0.01,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.5
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.5
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c"
+          ]
+        ],
+        "absoluteResidual": 0.0
+      }
+    },
+    {
+      "id": "connected-self-loop",
+      "players": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "comparisons": [
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 2.25
+        },
+        {
+          "winner": "a",
+          "loser": "b",
+          "weight": 1.75
+        },
+        {
+          "winner": "b",
+          "loser": "a",
+          "weight": 0.5
+        },
+        {
+          "winner": "b",
+          "loser": "c",
+          "weight": 2
+        },
+        {
+          "winner": "a",
+          "loser": "c",
+          "weight": 0.5
+        },
+        {
+          "winner": "c",
+          "loser": "a",
+          "weight": 1.25
+        },
+        {
+          "winner": "c",
+          "loser": "b",
+          "weight": 1.5
+        },
+        {
+          "winner": "c",
+          "loser": "d",
+          "weight": 3
+        },
+        {
+          "winner": "d",
+          "loser": "b",
+          "weight": 2
+        },
+        {
+          "winner": "d",
+          "loser": "c",
+          "weight": 0.75
+        },
+        {
+          "winner": "a",
+          "loser": "a",
+          "weight": 7
+        },
+        {
+          "winner": "b",
+          "loser": "b",
+          "weight": 0.2
+        }
+      ],
+      "options": {
+        "alpha": 0,
+        "maxBeta": 20
+      },
+      "optionalSelfLoops": true,
+      "reference": {
+        "scores": {
+          "a": 0.2368439919700588,
+          "b": -0.3466088328075667,
+          "c": 0.16572268425584993,
+          "d": -0.05595784341834201
+        },
+        "componentCenteredScores": {
+          "a": 0.2368439919700588,
+          "b": -0.3466088328075667,
+          "c": 0.16572268425584993,
+          "d": -0.05595784341834201
+        },
+        "scaledForOneRankWinProbability75Percent": {
+          "a": 0.478997541938738,
+          "b": -0.7009879268969081,
+          "c": 0.3351605322210446,
+          "d": -0.11317014726287446
+        },
+        "beta": 1.1109266091964891,
+        "predictions": [
+          {
+            "a": "a",
+            "b": "b",
+            "probability": 0.7852194690312466
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "probability": 0.5394232752646618
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "probability": 0.657137254696763
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "probability": 0.2426279467028973
+          },
+          {
+            "a": "b",
+            "b": "d",
+            "probability": 0.34394026816064066
+          },
+          {
+            "a": "c",
+            "b": "d",
+            "probability": 0.6207049838706152
+          }
+        ],
+        "components": [
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "absoluteResidual": 9.483281781407543e-13
+      }
+    }
+  ]
+}
