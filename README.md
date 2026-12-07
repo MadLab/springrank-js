@@ -64,6 +64,6 @@ python test/fixtures/generate.py /path/to/pinned/SpringRank > test/fixtures/pyth
 
 ## Related projects
 
-Compare rating models on race results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/). For ratings that change over time, see [Whole-History Rating in JavaScript](https://github.com/MadLab/whole-history-rating-js).
+Compare rating models on race results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/). For ratings that change over time, see [Whole-History Rating in JavaScript](https://github.com/MadLab/whole-history-rating-js) and [KickScore in JavaScript](https://github.com/MadLab/kickscore-js).
 
 Published by [MadLab](https://madlab.com/).
