@@ -61,3 +61,9 @@ To regenerate the fixtures in a Python 3.12 environment, supply a clean checkout
 python -m pip install numpy==2.3.5 scipy==1.17.0
 python test/fixtures/generate.py /path/to/pinned/SpringRank > test/fixtures/python-0.0.10.json
 ```
+
+## Related projects
+
+Compare rating models on race results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/). For ratings that change over time, see [Whole-History Rating in JavaScript](https://github.com/MadLab/whole-history-rating-js).
+
+Published by [MadLab](https://madlab.com/).
