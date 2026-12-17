@@ -5,7 +5,7 @@ SpringRank turns weighted, directed comparisons into scores and head-to-head pro
 ## Install
 
 ```sh
-npm install github:MadLab/springrank-js
+npm install @madlab/springrank-js
 ```
 
 ```js
