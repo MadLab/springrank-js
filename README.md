@@ -2,6 +2,8 @@
 
 SpringRank turns weighted, directed comparisons into scores and head-to-head probabilities. It can rank a group from wins and losses even when only some pairs have met. The package runs in Node.js and in the browser with zero runtime dependencies.
 
+[npm package](https://www.npmjs.com/package/@madlab/springrank-js) · [Changelog](https://github.com/MadLab/springrank-js/blob/main/CHANGELOG.md)
+
 ## Install
 
 ```sh
@@ -22,6 +24,8 @@ console.log(model.scores.get("Ari"));
 console.log(model.predict("Ari", "Sam"));
 console.log(model.diagnostics.converged);
 ```
+
+The solver converges with a score of `0.1905` for Ari and `0.0476` for Sam. Those scores measure relative strength in this group. Call `predict` to turn the difference into a win probability. Here Ari has a **57.4%** chance of beating Sam.
 
 Node.js 20 and newer can import the package directly. In a browser without a bundler, serve `src/index.js` as an ES module and import it from its URL.
 
@@ -64,6 +68,10 @@ python test/fixtures/generate.py /path/to/pinned/SpringRank > test/fixtures/pyth
 
 ## Related projects
 
-Compare rating models on race results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/). For ratings that change over time, see [Whole-History Rating in JavaScript](https://github.com/MadLab/whole-history-rating-js) and [KickScore in JavaScript](https://github.com/MadLab/kickscore-js).
+- [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/) compares SpringRank with other models on race results.
+- [Multiplayer Elo](https://github.com/MadLab/Multiplayer-Elo) updates ratings from a single finishing order.
+- [Whole-History Rating](https://github.com/MadLab/whole-history-rating-js) and [KickScore](https://github.com/MadLab/kickscore-js) model how skill changes over time.
 
-Published by [MadLab](https://madlab.com/).
+---
+
+JavaScript implementation by [Robert Gentel](https://madlab.com/is/robertgentel) with support from [MadLab](https://madlab.com). [MIT license](LICENSE)
